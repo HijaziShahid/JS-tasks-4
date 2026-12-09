@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 9</title>
+    <style>
+        .back-btn {
+    display: inline-block;
+    background: #2478c5;
+    color: white;
+    text-decoration: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #4da3ff;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(55, 145, 230, 0.3);
+}
+    </style>
+</head>
+<body>
+
+    <a href="index.html" class="back-btn">← Back to Tasks</a>
+
+    <script>
+
+        var amount = +prompt("Enter shopping amount:")
+
+        if (amount > 100) {
+
+            var member = prompt("Are you a premium member? Yes / No")
+            var convert = member.toLowerCase()
+
+            if (convert == "yes") {
+
+                var discount = amount * 15 / 100
+                var total = amount - discount
+
+                alert(`Discount: 15% \nDiscount Amount: ${discount} \nTotal: ${total}`)
+
+            }
+            else {
+
+                var discount = amount * 10 / 100
+                var total = amount - discount
+
+                alert(`Discount: 10% \nDiscount Amount: ${discount} \nTotal: ${total}`)
+
+            }
+
+        }
+        else {
+            alert("No Discount")
+        }
+
+    </script>
+</body>
+</html>

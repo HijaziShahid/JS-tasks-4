@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 4</title>
+    <style>
+        .back-btn {
+    display: inline-block;
+    background: #2478c5;
+    color: white;
+    text-decoration: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #4da3ff;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(55, 145, 230, 0.3);
+}
+    </style>
+</head>
+<body>
+
+    <a href="index.html" class="back-btn">← Back to Tasks</a>
+
+
+    <script>
+
+        var age = +prompt("Enter your age ")
+
+        if (age >= 18) {
+            alert("You can enter the event")
+            
+        }else {
+            var permision = prompt("Do you have permission? Yes / No")
+             if(permision == "Yes"){
+                 alert("You can enter with permission")
+             }
+             else{
+                 alert("You cannot enter")
+             }
+        }
+    </script>
+</body>
+</html>

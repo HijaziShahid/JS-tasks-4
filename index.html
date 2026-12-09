@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Tasks</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #080f1c;
+            color: #eef4ff;
+            padding: 45px 8%;
+        }
+
+        .heading {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .heading h1 {
+            font-size: 36px;
+            color: #eef4ff;
+            letter-spacing: 1px;
+        }
+
+        .heading span {
+            color: #4da3ff;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: linear-gradient(145deg, #14243b, #0d192b);
+            padding: 21px;
+            border-radius: 12px;
+            border: 1px solid #263e5e;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+            transition: 0.35s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            border-color: #398bdf;
+            box-shadow: 0 12px 30px rgba(35, 130, 220, 0.2);
+        }
+
+        .number {
+            display: inline-block;
+            color: #65b5ff;
+            background: rgba(65, 155, 235, 0.13);
+            padding: 8px 12px;
+            border-radius: 5px;
+            font-size: 15px;
+            font-weight: bold;
+            margin-bottom: 14px;
+            letter-spacing: 0.5px;
+        }
+
+        .card h2 {
+            font-size: 19px;
+            margin-bottom: 10px;
+            color: #eef4ff;
+            min-height: 23px;
+        }
+
+        .card p {
+            color: #aabbd0;
+            font-size: 12px;
+            line-height: 1.7;
+            min-height: 62px;
+        }
+
+        .btn {
+            display: block;
+            text-align: center;
+            text-decoration: none;
+            background: #2478c5;
+            color: #ffffff;
+            padding: 10px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #4da3ff;
+            box-shadow: 0 4px 15px rgba(55, 145, 230, 0.3);
+            transform: scale(1.02);
+        }
+
+        @media (max-width: 900px) {
+            .container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 30px 5%;
+            }
+
+            .container {
+                grid-template-columns: 1fr;
+            }
+
+            .heading h1 {
+                font-size: 27px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="heading">
+        <h1>JavaScript <span>Practice Tasks</span></h1>
+    </div>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="number">TASK 01</div>
+            <h2>Login System</h2>
+            <p>Check username and password using conditional statements.</p>
+            <a href="http://127.0.0.1:5500/task1.html" class="btn">Explore Task ↗</a>
+        </div>
+
+        <div class="card">
+            <div class="number">TASK 02</div>
+            <h2>Student Grade Calculator</h2>
+            <p>Calculate student grades based on marks and study stream.</p>
+            <a href="http://127.0.0.1:5500/task2.html" class="btn">Explore Task ↗</a>
+        </div>
+
+        <div class="card">
+            <div class="number">TASK 03</div>
+            <h2>Marks Range Checker</h2>
+            <p>Check whether student marks are between 70 and 80.</p>
+            <a href="http://127.0.0.1:5500/task3.html" class="btn">Explore Task ↗</a>
+        </div>
+
+        <div class="card">
+            <div class="number">TASK 04</div>
+            <h2>Age Category</h2>
+            <p>Check age and permission before allowing event entry.</p>
+            <a href="http://127.0.0.1:5500/task4.html" class="btn">Explore Task ↗</a>
+        </div>
+
+        <div class="card">
+            <div class="number">TASK 05</div>
+            <h2>Library Fine Calculator</h2>
+            <p>Calculate late book fines with premium membership discount.</p>
+            <a href="http://127.0.0.1:5500/task5.html" class="btn">Explore Task ↗</a>
+        </div>
+
+        <div class="card">
+            <div class="number">TASK 06</div>
+            <h2>Menu Selection System</h2>
+            <p>Display menu options and sub-options based on user selection.</p>
+            <a href="http://127.0.0.1:5500/task6.html" class="btn">Explore Task ↗</a>
+        </div>
+
+        <div class="card">
+            <div class="number">TASK 07</div>
+            <h2>Car Rental Eligibility</h2>
+            <p>Check age, driving license and parental permission.</p>
+            <a href="http://127.0.0.1:5500/task7.html" class="btn">Explore Task ↗</a>
+        </div>
+
+        <div class="card">
+            <div class="number">TASK 08</div>
+            <h2>Voting Eligibility</h2>
+            <p>Determine whether a user meets the legal voting age.</p>
+            <a href="http://127.0.0.1:5500/task8.html" class="btn">Explore Task ↗</a>
+        </div>
+
+        <div class="card">
+            <div class="number">TASK 09</div>
+            <h2>Shopping Discount</h2>
+            <p>Calculate discounts based on shopping amount and membership.</p>
+            <a href="http://127.0.0.1:5500/task9.html" class="btn">Explore Task ↗</a>
+        </div>
+
+        <div class="card">
+            <div class="number">TASK 10</div>
+            <h2>Special Offers</h2>
+            <p>Give special discounts to eligible first-time customers.</p>
+            <a href="http://127.0.0.1:5500/task10.html" class="btn">Explore Task ↗</a>
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2</title>
+    <style>
+        .back-btn {
+    display: inline-block;
+    background: #2478c5;
+    color: white;
+    text-decoration: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #4da3ff;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(55, 145, 230, 0.3);
+}
+    </style>
+</head>
+<body>
+ 
+    <a href="index.html" class="back-btn">← Back to Tasks</a>
+
+    <script>
+
+        var marks = +prompt("Enter your marks:")
+        var stream = prompt("enter your stream  Science , Arts:")
+        var convert = stream.toLowerCase()
+
+
+         if (marks >= 90) {
+            alert("A+")
+            
+            
+        }
+         else if(marks >= 75 && marks <= 89 && convert == "science"){
+            alert("A")
+        }
+         else if(marks >= 75 && marks <= 89 && convert == "arts"){
+            alert("B")
+        }
+         else if(marks >= 50 && marks <= 74){
+            alert("C")
+        }
+         else{
+            alert("Fail")
+         }
+    </script>
+</body>
+</html>
